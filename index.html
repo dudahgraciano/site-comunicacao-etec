@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal ETEC - Mural e Mensagens</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📢 Portal ETEC</h1>
+            <p class="subtitle">Mural de Avisos e Comunicação</p>
+        </header>
+
+        <div class="content-grid">
+            <div class="card">
+                <h2>📌 Mural de Avisos</h2>
+                <div class="avisos-container" id="muralAvisos">
+                    <div class="aviso importante">
+                        <div class="aviso-titulo">🔴 SEMANA DE PROVAS</div>
+                        <div class="aviso-data">📅 Data: 02/12/2025 a 06/12/2025</div>
+                        <div class="aviso-descricao">
+                            A semana de provas do 4º bimestre acontecerá na primeira semana de dezembro. 
+                            Estudem o conteúdo programático divulgado pelos professores.
+                        </div>
+                    </div>
+
+                    <div class="aviso evento">
+                        <div class="aviso-titulo">🎓 APRESENTAÇÃO DE TCC - ESTA SEMANA!</div>
+                        <div class="aviso-data">📅 Data: 25/11/2025 a 29/11/2025</div>
+                        <div class="aviso-descricao">
+                            As apresentações dos Trabalhos de Conclusão de Curso estão acontecendo esta semana no auditório. 
+                            Cada grupo terá 15 minutos para apresentação. Verifiquem o cronograma na secretaria.
+                        </div>
+                    </div>
+
+                    <div class="aviso">
+                        <div class="aviso-titulo">🎉 FESTA DE FORMATURA</div>
+                        <div class="aviso-data">📅 Data: 20/12/2025</div>
+                        <div class="aviso-descricao">
+                            A cerimônia de formatura será realizada no salão de eventos. 
+                            Convites disponíveis na secretaria a partir do dia 10/12.
+                        </div>
+                    </div>
+
+                    <div class="aviso importante">
+                        <div class="aviso-titulo">📚 DEVOLUÇÃO DE LIVROS</div>
+                        <div class="aviso-data">📅 Prazo: até 10/12/2025</div>
+                        <div class="aviso-descricao">
+                            Todos os livros da biblioteca devem ser devolvidos até o dia 10/12. 
+                            Atrasos impedirão a retirada de documentos.
+                        </div>
+                    </div>
+
+                    <div class="aviso">
+                        <div class="aviso-titulo">💬 RESPOSTA: Horário da secretaria</div>
+                        <div class="aviso-data">📅 27/11/2025</div>
+                        <div class="aviso-descricao">
+                            Em resposta à dúvida sobre horário de atendimento: A secretaria funciona de segunda a sexta, 
+                            das 8h às 17h, com intervalo das 12h às 13h.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>✉ Mensagens Anônimas</h2>
+                <form id="formMensagem">
+                    <div class="form-group">
+                        <label for="tipo">Tipo de Mensagem:</label>
+                        <select id="tipo" required>
+                            <option value="">Selecione...</option>
+                            <option value="duvida">Dúvida</option>
+                            <option value="esclarecimento">Pedido de Esclarecimento</option>
+                            <option value="sugestao">Sugestão</option>
+                            <option value="reclamacao">Reclamação</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="assunto">Assunto:</label>
+                        <input type="text" id="assunto" placeholder="Ex: Horário das provas" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensagem">Sua Mensagem:</label>
+                        <textarea id="mensagem" placeholder="Escreva sua dúvida ou pedido aqui..." required></textarea>
+                    </div>
+
+                    <button type="submit">📮 Enviar Mensagem Anônima</button>
+
+                    <div class="mensagem-sucesso" id="mensagemSucesso">
+                        ✅ Mensagem enviada com sucesso! A resposta será publicada no mural em breve.
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
